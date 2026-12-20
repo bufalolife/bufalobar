@@ -1,0 +1,17 @@
+
+{
+  "name": "bufalobar",
+  "version": "1.0.0",
+  "description": "Jeu multijoueur BUFALOBAR",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "ws": "^8.18.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
